@@ -1,0 +1,64 @@
+{
+  "started_at": 1795695920.0214417,
+  "checks": {
+    "unit_tests": {
+      "ok": true,
+      "detail": "34 tests OK"
+    },
+    "model_registry": {
+      "ok": true,
+      "detail": "24 models registered"
+    },
+    "binance_connected": {
+      "ok": true,
+      "detail": "CONNECTED"
+    },
+    "live_candles": {
+      "ok": true,
+      "detail": "250 live 5m bars, last=60661.12, status=LIVE, error=None"
+    },
+    "models_loaded": {
+      "ok": true,
+      "detail": "24 specialists available, feature_count=47"
+    },
+    "live_inference": {
+      "ok": true,
+      "detail": "{\n\"long_probability\": 0.1409,\n\"short_probability\": 0.3695,\n\"no_trade_probability\": 0.4896,\n\"recommended_direction\": \"NO_TRADE\",\n\"confidence\": 0.4896,\n\"agreement\": 0.25,\n\"quality_score\": 36.9\n}"
+    },
+    "live_scanner": {
+      "ok": true,
+      "detail": "setup=no qualifying setup (rejected: see diagnostics)"
+    },
+    "ensemble_engine": {
+      "ok": true,
+      "detail": "decision=NO TRADE, quality=56.7, reason=Quality score 56.7 below minimum institutional bar (60.0)."
+    },
+    "pattern_recognition": {
+      "ok": true,
+      "detail": "0 patterns detected"
+    },
+    "dataset_catalog": {
+      "ok": true,
+      "detail": "44 datasets registered"
+    },
+    "model_governance": {
+      "ok": true,
+      "detail": "tracked=0, status=AWAITING_SETUPS_COMPLETION"
+    },
+    "setup_ranking": {
+      "ok": true,
+      "detail": "8 setups, order check passed=True"
+    },
+    "indian_live": {
+      "ok": true,
+      "detail": "data_status=MARKET CLOSED / STALE DATA, last_price=25884.5, candles=376"
+    },
+    "indian_live_inference": {
+      "ok": true,
+      "detail": "{\n\"long_probability\": 0.1034,\n\"short_probability\": 0.3994,\n\"no_trade_probability\": 0.4972,\n\"recommended_direction\": \"NO_TRADE\",\n\"confidence\": 0.4972,\n\"agreement\": 1.0,\n\"quality_score\": 39.9\n}"
+    }
+  },
+  "elapsed_seconds": 3.8,
+  "passed": 14,
+  "total": 14
+}

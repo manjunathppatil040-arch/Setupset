@@ -1,0 +1,345 @@
+{
+  "last_updated": "2026-11-26 12:02:47.363286",
+  "downloads": [
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-12",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-12.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-12.zip",
+      "sha256": "8e3b780eddcff7f19f24f25d799b2affe03113b90457b8caa22a454f065fbf56",
+      "downloaded_at": "2026-11-26 12:00:10.042308"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-01",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-01.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-01.zip",
+      "sha256": "0b77520b2fc89c896430fd885bda345a808d61a512ef34ce62cf6a150b81e9ff",
+      "downloaded_at": "2026-11-26 12:00:27.699542"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-02",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-02.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-02.zip",
+      "sha256": "337dd3741251bafe88c6e6faf39bcb89b75b6504f9d5ddc67221ee9371a7e7d4",
+      "downloaded_at": "2026-11-26 12:00:36.659400"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-03",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-03.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-03.zip",
+      "sha256": "840da3f1dba73d44c483b2c600528ee845366a8f2dec3db1d0be9e128741ec19",
+      "downloaded_at": "2026-11-26 12:00:43.579084"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-04",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-04.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-04.zip",
+      "sha256": "0ce744f9e9712a818b0090572d5541b83c2acec7d67de808ee5a66ff4299b008",
+      "downloaded_at": "2026-11-26 12:00:46.864610"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-05",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-05.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-05.zip",
+      "sha256": "d288014d0cde16c31d524dc63a9ed779de6c1a65e08df6b069ced8b688da21e4",
+      "downloaded_at": "2026-11-26 12:00:48.128264"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-06",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-06.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-06.zip",
+      "sha256": "781415877a1eaf4b376351bb3dc3cc31bc941b009a7b89a6a833cb6fb757279f",
+      "downloaded_at": "2026-11-26 12:00:49.381940"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-07",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-07.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-07.zip",
+      "sha256": "88859cd91277f3e0c9df85bb66f5c2d91273612a7ccd60e2a4be86ea3cc4b84c",
+      "downloaded_at": "2026-11-26 12:00:50.682922"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-08",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-08.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-08.zip",
+      "sha256": "a36e0b195d907bf100788f48ebae360ade5a31066bdee8469f610b802ff8e8f0",
+      "downloaded_at": "2026-11-26 12:00:55.894194"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-09",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-09.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-09.zip",
+      "sha256": "4058d18e256eb96841c67cb6e27375f0dcee6d2d425b4ad5907f055890ca5761",
+      "downloaded_at": "2026-11-26 12:01:01.672257"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-10",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-10.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-10.zip",
+      "sha256": "6a14d2b75ad5020d56c12cd17e90e6661023f34a12fa4173364fd26a9879ae56",
+      "downloaded_at": "2026-11-26 12:01:06.531072"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "period": "2023-11",
+      "market_type": "spot",
+      "file_name": "BTCUSDT-5m-2023-11.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\BTCUSDT\\5m\\BTCUSDT-5m-2023-11.zip",
+      "sha256": "dcf1c619885ca4fc351b4c990afe850141563f09e61b386a8d9151ea402575e2",
+      "downloaded_at": "2026-11-26 12:01:17.548764"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-01",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-01.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-01.zip",
+      "sha256": "128846e4dedbedf4692637e9460cd143afe0dc9184cabea74d193373243caa6f",
+      "downloaded_at": "2026-11-26 12:01:20.148550"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-02",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-02.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-02.zip",
+      "sha256": "17d0ce47f0bc993d8183547fec8e8a08408700da265296b86f44bfa8c574ce79",
+      "downloaded_at": "2026-11-26 12:01:21.535296"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-03",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-03.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-03.zip",
+      "sha256": "048244294ce3d656c9d29a376cfd244df6f6c604bfe0d070888fa87a528ff0d4",
+      "downloaded_at": "2026-11-26 12:01:23.520798"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-04",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-04.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-04.zip",
+      "sha256": "a7d6f75934374f8b2e60724a84c9818e0ce05cc21aef4369bf8b1e54539a42f1",
+      "downloaded_at": "2026-11-26 12:01:27.490245"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-05",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-05.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-05.zip",
+      "sha256": "63f53de454616bd678b7df3a7e66b5172bec0f197d039c3b782fa17df42cd56b",
+      "downloaded_at": "2026-11-26 12:01:28.740243"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-06",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-06.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-06.zip",
+      "sha256": "72ac52281cf604c6b0da9fe5dfe15e47ee2d6f6216c5e9bc9ba1ca6963d58607",
+      "downloaded_at": "2026-11-26 12:01:30.086904"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-08",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-08.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-08.zip",
+      "sha256": "6b57b67b546d7565361f613985f2006fb6bb2a20b9898932f1a7ed7bd7889da1",
+      "downloaded_at": "2026-11-26 12:01:46.204267"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-09",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-09.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-09.zip",
+      "sha256": "cfa30fa2cfb5b52414e92fd4ec43d15b45ccad829a72bd0ec59dc91b626f8a96",
+      "downloaded_at": "2026-11-26 12:01:47.508675"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-10",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-10.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-10.zip",
+      "sha256": "cb38c060ae4611abc6c0310a5b54ce43c04a1dee0f29cff796ca3d6f3c7a1ced",
+      "downloaded_at": "2026-11-26 12:01:48.883352"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "period": "2023-12",
+      "market_type": "spot",
+      "file_name": "ETHUSDT-5m-2023-12.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\ETHUSDT\\5m\\ETHUSDT-5m-2023-12.zip",
+      "sha256": "79f3877894684fc7677abe104a75e1d9517b11a0d03a5fc6a6a7062d18a98dfb",
+      "downloaded_at": "2026-11-26 12:02:06.660292"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-01",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-01.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-01.zip",
+      "sha256": "916edc263ddb809d0cac74dcb29fa911d4532a110767a9445df6f03e9fc7121d",
+      "downloaded_at": "2026-11-26 12:02:08.030478"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-02",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-02.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-02.zip",
+      "sha256": "db66d67ca1d6b65d5cb8e175745f317ae73059f97ec88d90d07879e3d6d13d60",
+      "downloaded_at": "2026-11-26 12:02:16.926016"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-03",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-03.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-03.zip",
+      "sha256": "7e10cf774dac075972595f086c11ce6dd70ed4a9ef6fcab964d28ce7858f0f02",
+      "downloaded_at": "2026-11-26 12:02:18.581609"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-04",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-04.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-04.zip",
+      "sha256": "9d682cf2804e4d8105240935ad51b9d07255c6b10286e15eeca9c12a5a26e058",
+      "downloaded_at": "2026-11-26 12:02:19.888866"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-05",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-05.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-05.zip",
+      "sha256": "aa5c12f6393a3ce17d10c7cc1fa9273f15978443718e0988b6bcb484b042f27f",
+      "downloaded_at": "2026-11-26 12:02:22.357443"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-06",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-06.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-06.zip",
+      "sha256": "9c4ff7680a4571d06235c7cfe6663727d45e3c93847b25dd448d8f385e3da90f",
+      "downloaded_at": "2026-11-26 12:02:23.525700"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-07",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-07.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-07.zip",
+      "sha256": "f70cc7d64e61c9b9c19975e1e27cfc8d65b88309cbf8875eaa7800f0237cd61c",
+      "downloaded_at": "2026-11-26 12:02:25.974148"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-08",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-08.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-08.zip",
+      "sha256": "7d69a71fa5978de186cc5516c1df715f3e2b76eeb4e8df6420b5d3101ddff593",
+      "downloaded_at": "2026-11-26 12:02:27.224658"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-09",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-09.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-09.zip",
+      "sha256": "f41fb71a8509d6ce8bab61fd47ea60fb42775ac2cd87e8bf85591600439f4c03",
+      "downloaded_at": "2026-11-26 12:02:28.551473"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-10",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-10.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-10.zip",
+      "sha256": "c7cac86a69d3d711725ccaf09bc1a3e7721dccda17b80c63c43953ef30507b57",
+      "downloaded_at": "2026-11-26 12:02:42.587958"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-11",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-11.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-11.zip",
+      "sha256": "f974ec9098658a650dce94e1c6a16bc032c401f40f7df0d681268df2f2945471",
+      "downloaded_at": "2026-11-26 12:02:45.041804"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "5m",
+      "period": "2023-12",
+      "market_type": "spot",
+      "file_name": "SOLUSDT-5m-2023-12.zip",
+      "path": "C:\\Users\\Manjunath\\Desktop\\hackers\\src\\data\\raw\\spot\\SOLUSDT\\5m\\SOLUSDT-5m-2023-12.zip",
+      "sha256": "33cad76f5cbc1e24c11a537266c8b4b1ecdeab39da158cd6d9c2e831ac6b6954",
+      "downloaded_at": "2026-11-26 12:02:47.363274"
+    }
+  ]
+}

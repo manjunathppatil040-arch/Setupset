@@ -1,0 +1,364 @@
+{
+  "crypto": [
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-01",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-02",
+      "success": true,
+      "records": 8064,
+      "checksum": false,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-03",
+      "success": true,
+      "records": 8912,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-04",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-05",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-06",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-07",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-08",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-09",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-10",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-11",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "2023-12",
+      "success": true,
+      "records": 8928,
+      "checksum": false,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-01",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-02",
+      "success": true,
+      "records": 8064,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-03",
+      "success": true,
+      "records": 8912,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-04",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-05",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-06",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-07",
+      "success": false,
+      "records": 0,
+      "checksum": false,
+      "error": "No candles downloaded or extracted."
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-08",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-09",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-10",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-11",
+      "success": false,
+      "records": 0,
+      "checksum": false,
+      "error": "No candles downloaded or extracted."
+    },
+    {
+      "symbol": "ETHUSDT",
+      "period": "2023-12",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-01",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-02",
+      "success": true,
+      "records": 8064,
+      "checksum": false,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-03",
+      "success": true,
+      "records": 8912,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-04",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-05",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-06",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-07",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-08",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-09",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-10",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-11",
+      "success": true,
+      "records": 8640,
+      "checksum": true,
+      "error": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "period": "2023-12",
+      "success": true,
+      "records": 8928,
+      "checksum": true,
+      "error": null
+    }
+  ],
+  "indian": [
+    {
+      "symbol": "NIFTY50",
+      "interval": "5m",
+      "success": true,
+      "records": 4496,
+      "error": null
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "interval": "5m",
+      "success": true,
+      "records": 4496,
+      "error": null
+    },
+    {
+      "symbol": "RELIANCE",
+      "interval": "5m",
+      "success": true,
+      "records": 4402,
+      "error": null
+    },
+    {
+      "symbol": "TCS",
+      "interval": "5m",
+      "success": true,
+      "records": 4390,
+      "error": null
+    },
+    {
+      "symbol": "NIFTY50",
+      "interval": "1h",
+      "success": true,
+      "records": 3447,
+      "error": null
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "interval": "1h",
+      "success": true,
+      "records": 3447,
+      "error": null
+    },
+    {
+      "symbol": "NIFTY50",
+      "interval": "1d",
+      "success": true,
+      "records": 2466,
+      "error": null
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "interval": "1d",
+      "success": true,
+      "records": 2467,
+      "error": null
+    },
+    {
+      "symbol": "RELIANCE",
+      "interval": "1d",
+      "success": true,
+      "records": 2471,
+      "error": null
+    },
+    {
+      "symbol": "TCS",
+      "interval": "1d",
+      "success": true,
+      "records": 2471,
+      "error": null
+    }
+  ]
+}
